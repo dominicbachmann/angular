@@ -14,6 +14,8 @@ using the built-in [`@defer` feature](/guide/templates/defer) instead. The `@def
 of any components, directives, and pipes inside the `@defer` block to be extracted into separate JavaScript 
 chunks automatically and loaded only when necessary, based on the configured triggers.
 
+HELPFUL: In addition to the options mentioned in the following sections, you can also create components dynamically using the [`createComponent` function](/api/core/createComponent).
+
 ## Using NgComponentOutlet
 
 `NgComponentOutlet` is a structural directive that dynamically renders a given component in a
